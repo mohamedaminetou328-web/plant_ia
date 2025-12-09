@@ -1,0 +1,18 @@
+
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../Downloads/Healthy_leaves"
+		},
+		{
+			"path": "../../Downloads/Late_blight_leaves"
+		},
+		{
+			"path": "../../Downloads/Early_blight_leaves/Early_blight_leaves"
+		}
+	],
+	"settings": {}
+}
